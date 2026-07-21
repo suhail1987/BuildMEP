@@ -1,0 +1,156 @@
+<style>
+.bm-workflow{
+    margin:50px 0;
+}
+
+.bm-workflow-title{
+    text-align:center;
+    font-size:32px;
+    font-weight:700;
+    color:#132742;
+    margin-bottom:15px;
+}
+
+.bm-workflow-subtitle{
+    text-align:center;
+    color:#607086;
+    max-width:800px;
+    margin:0 auto 40px;
+    line-height:1.7;
+}
+
+.bm-flow{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+}
+
+.bm-step{
+    background:#fff;
+    border:1px solid #dce6f2;
+    border-radius:14px;
+    padding:18px 20px;
+    min-width:180px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.04);
+    transition:.3s;
+}
+
+.bm-step:hover{
+    transform:translateY(-5px);
+    border-color:#1d5fd1;
+    box-shadow:0 12px 28px rgba(29,95,209,.12);
+}
+
+.bm-number{
+    width:38px;
+    height:38px;
+    margin:0 auto 12px;
+    background:#0f2746;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+}
+
+.bm-step-title{
+    font-weight:700;
+    color:#132742;
+    margin-bottom:6px;
+}
+
+.bm-step-text{
+    font-size:14px;
+    color:#607086;
+    line-height:1.5;
+}
+
+.bm-arrow{
+    font-size:30px;
+    color:#1d5fd1;
+    font-weight:bold;
+}
+
+@media(max-width:992px){
+
+.bm-flow{
+    flex-direction:column;
+}
+
+.bm-arrow{
+    transform:rotate(90deg);
+}
+
+.bm-step{
+    width:100%;
+    max-width:400px;
+}
+
+}
+</style>
+
+<section class="bm-workflow">
+
+<h2 class="bm-workflow-title">
+How the Heat Load Calculation Works
+</h2>
+
+<p class="bm-workflow-subtitle">
+The BuildMEP Heat Load Calculator follows a structured engineering workflow to estimate the cooling load and recommend the appropriate air-conditioning capacity.
+</p>
+
+<div class="bm-flow">
+
+<div class="bm-step">
+<div class="bm-number">1</div>
+<div class="bm-step-title">Project Setup</div>
+<div class="bm-step-text">Location, room type and project details.</div>
+</div>
+
+<div class="bm-arrow">➜</div>
+
+<div class="bm-step">
+<div class="bm-number">2</div>
+<div class="bm-step-title">Room Geometry</div>
+<div class="bm-step-text">Length, width, height, floor area and volume.</div>
+</div>
+
+<div class="bm-arrow">➜</div>
+
+<div class="bm-step">
+<div class="bm-number">3</div>
+<div class="bm-step-title">Design Conditions</div>
+<div class="bm-step-text">Indoor and outdoor temperature & humidity.</div>
+</div>
+
+<div class="bm-arrow">➜</div>
+
+<div class="bm-step">
+<div class="bm-number">4</div>
+<div class="bm-step-title">Internal Heat Gains</div>
+<div class="bm-step-text">Occupants, lighting and equipment.</div>
+</div>
+
+<div class="bm-arrow">➜</div>
+
+<div class="bm-step">
+<div class="bm-number">5</div>
+<div class="bm-step-title">Building Envelope</div>
+<div class="bm-step-text">Walls, roof, windows and ventilation.</div>
+</div>
+
+<div class="bm-arrow">➜</div>
+
+<div class="bm-step">
+<div class="bm-number">6</div>
+<div class="bm-step-title">Cooling Load Results</div>
+<div class="bm-step-text">kW, TR, SHR and recommended AC capacity.</div>
+</div>
+
+</div>
+
+</section>
